@@ -188,7 +188,7 @@ match month:
   case _:
     print("No match")
 """
-
+"""
 #for loop
 fruits = ["apple", "banana", "orange"]
 for x in fruits:
@@ -196,6 +196,25 @@ for x in fruits:
 
 for x in "banana":
   print(x)
+"""
+
+#ex1-task1
+resources = [[101, "Laptop", "Electronics", 8],
+[102, "Projector", "Electronics", 0],
+[103, "Whiteboard", "Classroom", 5],
+[104, "Microphone", "Audio", 3],
+[105, "Camera", "Electronics", 2]
+]
+def display_resources(resources):
+  if len(resources)==0:
+    print ("Not available")
+    return
+  for x in resources:
+    print("ID" ,x[0])
+    print("Name",x[1])
+    print("category",x[2])
+    print("Quantity",x[3])
+
 
 
 
