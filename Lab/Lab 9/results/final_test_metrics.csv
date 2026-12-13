@@ -1,0 +1,2 @@
+Best_Experiment,Test_Accuracy,Test_Balanced_Accuracy,Test_Macro_F1,Test_Weighted_F1,Test_ROC_AUC_OvR
+Median + StandardScaler + NoClassWeight,0.8950745171422843,0.653892525817852,0.694955856526291,0.889641422150505,0.9525319309122483

@@ -1,0 +1,18 @@
+{
+    "selected_experiment": "Median + StandardScaler + NoClassWeight",
+    "configuration": {
+        "name": "Median + StandardScaler + NoClassWeight",
+        "imputer": "median",
+        "scaler": "standard",
+        "class_weight": null
+    },
+    "selection_metric": "Validation Macro F1",
+    "secondary_metric": "Validation Balanced Accuracy",
+    "test_metrics": {
+        "accuracy": 0.8950745171422843,
+        "balanced_accuracy": 0.653892525817852,
+        "macro_f1": 0.694955856526291,
+        "weighted_f1": 0.889641422150505,
+        "macro_roc_auc_ovr": 0.9525319309122483
+    }
+}

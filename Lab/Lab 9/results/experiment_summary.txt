@@ -1,0 +1,40 @@
+BANGLADESH STUDENT PERFORMANCE AND DROPOUT RISK PREDICTION
+====================================================================
+
+Dataset: bangladesh_student_performance.csv
+Target: dropout_risk_label
+Existing data_split was preserved.
+Training records: 70163
+Validation records: 14874
+Test records: 14963
+
+PREPROCESSING EXPERIMENTS
+                              Experiment    Imputation  Scaling Class_Weight  Validation_Accuracy  Validation_Balanced_Accuracy  Validation_Macro_F1  Validation_Weighted_F1  Validation_High_Risk_F1  Validation_ROC_AUC_OvR
+ Median + StandardScaler + NoClassWeight        median standard         None             0.892497                      0.644690             0.682235                0.886659                 0.501253                0.950266
+            Median + NoScaler + Balanced        median     none     balanced             0.823988                      0.757366             0.658949                0.844207                 0.551416                0.934414
+        Median + RobustScaler + Balanced        median   robust     balanced             0.825266                      0.756689             0.658192                0.845191                 0.546262                0.934021
+        Median + MinMaxScaler + Balanced        median   minmax     balanced             0.824392                      0.755414             0.656902                0.844474                 0.544379                0.933954
+      Median + StandardScaler + Balanced        median standard     balanced             0.824862                      0.754949             0.656857                0.844883                 0.543301                0.934035
+        Mean + StandardScaler + Balanced          mean standard     balanced             0.824862                      0.754949             0.656857                0.844883                 0.543301                0.934035
+MostFrequent + StandardScaler + Balanced most_frequent standard     balanced             0.824862                      0.754949             0.656857                0.844883                 0.543301                0.934035
+
+BEST CONFIGURATION
+Median + StandardScaler + NoClassWeight
+
+FINAL TEST METRICS
+                        Best_Experiment  Test_Accuracy  Test_Balanced_Accuracy  Test_Macro_F1  Test_Weighted_F1  Test_ROC_AUC_OvR
+Median + StandardScaler + NoClassWeight       0.895075                0.653893       0.694956          0.889641          0.952532
+
+TEST CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+         Low     0.9347    0.9672    0.9506     12423
+      Medium     0.6472    0.5675    0.6047      2088
+        High     0.6968    0.4270    0.5295       452
+
+    accuracy                         0.8951     14963
+   macro avg     0.7595    0.6539    0.6950     14963
+weighted avg     0.8874    0.8951    0.8896     14963
+
+
+IMPORTANT: Check how dropout_risk_label was generated. If it was calculated directly from any retained input feature, the model may suffer from target leakage. Use only information available before the dropout outcome for a genuine prediction task.
